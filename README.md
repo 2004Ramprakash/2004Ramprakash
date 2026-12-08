@@ -6,7 +6,7 @@
 
 <h1 align="center">Hey there, I'm Ramprakash 👋</h1>
 
-<h3 align="center">Aspiring Java Full Stack Developer | Localization Engineer</h3>
+<h3 align="center">Aspiring Java Developer | Localization Engineer</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&lines=Java+Developer;Full+Stack+Development+Enthusiast;Always+Learning+New+Technologies" />
@@ -23,7 +23,7 @@
 ## About Me
 
 <p align="center">
-  Hi! I'm Ramprakash M, an aspiring Java Full Stack Developer and currently working as a Localization Engineer at Lionbridge Technologies.
+  Hi! I'm Ramprakash M, an aspiring Java Developer and currently working as a Localization Engineer at Lionbridge Technologies.
 </p>
 
 - 🎓 B.Tech Information Technology graduate from Karpagam College of Engineering.
